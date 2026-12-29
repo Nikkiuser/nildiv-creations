@@ -1,0 +1,12 @@
+# Personal files & scratch — not part of the website
+my mandala_s/
+Claude skills/
+
+# Build/preview artifacts
+nildiv-site.zip
+
+# App & system noise
+.claude/
+Thumbs.db
+.DS_Store
+*.log

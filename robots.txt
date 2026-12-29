@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nildiv-creations.pages.dev/sitemap.xml
